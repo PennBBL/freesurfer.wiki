@@ -15,19 +15,19 @@ For more information see the FreeSurfer website wiki [https://surfer.nmr.mgh.har
 
 2) Create a FreeSurfer specific directory where you want the FreeSurfer output to go. 
 
-   `mkdir /import/monstrum/ONM/group_results/freesurfer/`  
+   mkdir /import/monstrum/ONM/group_results/freesurfer/  
 
 3) cd into the FreeSurfer SUBJECTS_DIR (but not into the subject specific directory if there is one i.e. /import/monstrum/ONM/group_results/freesurfer/bblid_scanid)  
 
-   `cd /import/monstrum/ONM/group_results/freesurfer/`  
+   cd /import/monstrum/ONM/group_results/freesurfer/  
 
 4) create a variable that gets the subject's MPRAGE nifti or an example dicom  
 
-  `mprage=`ls -d /import/monstrum/ONM/subjects/bblid_scanid/MPRAGE/nifti/mprage.nii.gz`  
+   mprage=`ls -d /import/monstrum/ONM/subjects/bblid_scanid/MPRAGE/nifti/mprage.nii.gz  
 
    OR  
 
-   `mprage=`ls -d /import/monstrum/ONM/subjects/bblid_scanid/MPRAGE/nifti/mprage_I0000.dcm`  
+    mprage=`ls -d /import/monstrum/ONM/subjects/bblid_scanid/MPRAGE/nifti/mprage_I0000.dcm  
 
 5) create a variable that gets the subject's subject id (this will be the name of the directory within the FreeSurfer SUBJECTS_DIR where the FreeSurfer data will be output)  
 
