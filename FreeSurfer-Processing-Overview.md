@@ -17,6 +17,8 @@ For more information see the FreeSurfer website wiki [https://surfer.nmr.mgh.har
 
     mkdir /import/monstrum/ONM/group_results/freesurfer/  
 
+    export SUBJECTS_DIR=/import/monstrum/ONM/group_results/freesurfer/
+
 3) cd into the FreeSurfer SUBJECTS_DIR (but not into the subject specific directory if there is one i.e. /import/monstrum/ONM/group_results/freesurfer/bblid_scanid)  
 
     cd /import/monstrum/ONM/group_results/freesurfer/  
