@@ -2,6 +2,8 @@
 
 To detail a how-to for running FreeSurfer on both a single subject, and a sample of multiple subjects 
 
+For more information see the FreeSurfer website wiki [https://surfer.nmr.mgh.harvard.edu/fswiki](https://surfer.nmr.mgh.harvard.edu/fswiki) or the PNC CFN FreeSurfer wiki [https://github.com/PennBBL/pncReproc2015Scripts/wiki/FreeSurfer-v5.3-CFN-Processing-Pipeline](https://github.com/PennBBL/pncReproc2015Scripts/wiki/FreeSurfer-v5.3-CFN-Processing-Pipeline)
+
 # Running FreeSurfer on a Single Subject:  
 
 ## Steps:  
