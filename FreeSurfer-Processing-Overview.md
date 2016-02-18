@@ -33,15 +33,15 @@ For more information see the FreeSurfer website wiki [https://surfer.nmr.mgh.har
 
 5) create a variable that gets the subject's subject id (this will be the name of the directory within the FreeSurfer SUBJECTS_DIR where the FreeSurfer data will be output)  
 
-    `subjid=12345_1234`  
+    subjid=12345_1234  
 
 4) Run recon-all initialize to set up the subject specific FreeSurfer directory  
 
-    `recon-all -i $mprage -subjid $subjid`  
+    recon-all -i $mprage -subjid $subjid  
 
 5) Run recon-all all to run FreeSurfer on that subject (Note: this will take approximately 16-24 hours)  
 
-    `recon-all -subjid $subjid -all -qcache`  
+    recon-all -subjid $subjid -all -qcache  
 
 6) Once FreeSurfer is finished, running, check for any study specific final output directories that the data should be moved to and/or follow-up scripts to run on that subject as needed  
 
