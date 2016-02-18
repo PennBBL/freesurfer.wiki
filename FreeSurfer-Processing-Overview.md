@@ -58,7 +58,10 @@ There are two scripts that run FreeSurfer on a sample of subjects:
   * Example: /import/monstrum/ONM/scripts/structural/freesurfer/surf2grid.sh  
 
 2) A grid submission script which is called by the wrapper script. This script, which is submitted to the grid, runs recon-all on each subject  
-  * Example: /import/monstrum/ONM/scripts/structural/freesurfer/freesurfer_grid_submission.sh
+  * Example: /import/monstrum/ONM/scripts/structural/freesurfer/freesurfer_grid_submission.sh  
+
+3) A symlink script which is run after FreeSurfer finishes running. This script moves the FreeSurfer output directories to the final output directories specific to the project exemplified. (this script is not necessary for FreeSurfer but illustrates what is the common directory structure for FreeSurfer across most projects on monstrum)  
+  * Example: /import/monstrum/ONM/scripts/structural/freesurfer/symlink_setup.sh
 
 ## Output:
 
