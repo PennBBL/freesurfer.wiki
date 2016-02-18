@@ -21,7 +21,7 @@ For more information see the FreeSurfer website wiki [https://surfer.nmr.mgh.har
 
 3) cd into the FreeSurfer SUBJECTS_DIR (but not into the subject specific directory if there is one i.e. /import/monstrum/ONM/group_results/freesurfer/bblid_scanid)  
 
-    cd /import/monstrum/ONM/group_results/freesurfer/  
+    cd $SUBJECTS_DIR  
 
 4) create a variable that gets the subject's MPRAGE nifti or an example dicom  
 
