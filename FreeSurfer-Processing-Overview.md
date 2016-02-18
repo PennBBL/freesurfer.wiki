@@ -23,11 +23,11 @@ For more information see the FreeSurfer website wiki [https://surfer.nmr.mgh.har
 
 4) create a variable that gets the subject's MPRAGE nifti or an example dicom  
 
-    mprage=`ls -d /import/monstrum/ONM/subjects/bblid_scanid/MPRAGE/nifti/mprage.nii.gz  
+    mprage=`ls -d /import/monstrum/ONM/subjects/bblid_scanid/MPRAGE/nifti/mprage.nii.gz`  
 
    OR  
 
-     mprage=`ls -d /import/monstrum/ONM/subjects/bblid_scanid/MPRAGE/nifti/mprage_I0000.dcm  
+     mprage=`ls -d /import/monstrum/ONM/subjects/bblid_scanid/MPRAGE/nifti/mprage_I0000.dcm`  
 
 5) create a variable that gets the subject's subject id (this will be the name of the directory within the FreeSurfer SUBJECTS_DIR where the FreeSurfer data will be output)  
 
